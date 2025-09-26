@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/styles/dark.qss</file>
+        <file>resources/styles/light.qss</file>
+        <file>resources/icons/add.png</file>
+        <file>resources/icons/delete.png</file>
+        <file>resources/icons/edit.png</file>
+    </qresource>
+</RCC>
